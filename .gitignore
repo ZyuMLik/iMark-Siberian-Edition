@@ -1,0 +1,13 @@
+*.exe
+*.dll
+*.bak
+*.dat
+*.prn
+*.bmp
+*.cst
+*.7z
+*.zip
+*.tmp
+patch.json
+/dist/
+/private/
